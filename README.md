@@ -53,7 +53,6 @@
 | **Spirifly** | Sitio web de utilidades y guías gaming ([spirifly.app](https://spirifly.app)) con planificador de materiales, contador de deseos y respaldo en Google Drive. | `JavaScript` `HTML/CSS` `Cloudflare Pages` | [Ver proyecto](https://github.com/sepoba18/Spirifly) |
 | **Control Financiero** | App Android personal para llevar presupuestos, gastos en cuotas y suscripciones de forma local. | `Kotlin` `Jetpack Compose` `Room` | [Repo Privado](https://github.com/sepoba18/Control_Financiero) |
 | **Cannon App** | App Android de catálogo y cotización de productos con descuentos por plaza y lector de códigos. | `Java` `Android SDK` `Material 3` | [Ver proyecto](https://github.com/sepoba18/Cannon) |
-| **Antigravity v2** | Proyecto personal para gestionar notas, servidor casero y bot de Telegram desde web y Android. | `Python` `FastAPI` `SQLite` `Kotlin` | [Repo Privado](https://github.com/sepoba18/antigravity-ecosystem-v2) |
 | **Simulación de Peaje** | Trabajo universitario en Java sobre concurrencia, hilos y sincronización. | `Java` `Threads` | [Ver proyecto](https://github.com/sepoba18/ProyectoPeaje) |
 | **SpaceX Mission Dashboard** | Dashboard en Streamlit para visualizar datos de lanzamientos de SpaceX. | `Python` `Streamlit` `Pandas` | [Ver proyecto](https://github.com/sepoba18/Solemne-3) |
 
