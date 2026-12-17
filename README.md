@@ -58,19 +58,3 @@
 
 ---
 
-### Estadísticas en GitHub
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sepoba18&show_icons=true&theme=tokyonight&hide_border=true&title_color=61afef&text_color=abb2bf&icon_color=98c379" alt="GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sepoba18&layout=compact&theme=tokyonight&hide_border=true&title_color=61afef&text_color=abb2bf" alt="Top Languages" width="48%" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sepoba18&theme=tokyonight&hide_border=true" alt="GitHub Streak" width="96%" />
-</p>
-
----
-
-<p align="center">
-  <sub>Sebastián Orellana</sub>
-</p>
